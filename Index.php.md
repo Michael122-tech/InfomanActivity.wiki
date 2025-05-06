@@ -1,3 +1,5 @@
+```php
+
 <?php
 require 'vendor/autoload.php';
 require 'getStudents.php';
@@ -33,3 +35,4 @@ switch ($method) {
     default:
         echo json_encode(['error' => 'Unsupported request']);
 }
+```
